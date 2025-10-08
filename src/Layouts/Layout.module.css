@@ -1,0 +1,23 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    margin-bottom: 80px;
+    border-radius: 10px;
+    background-color: #303030;
+}
+
+.header span{
+    color: #6552f4;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.footer{
+    text-align: center;
+    padding: 20px;
+    margin-top: 80px;
+    border-radius: 10px;
+    background-color: #303030;
+}
